@@ -50,7 +50,7 @@ drawbot-skia==0.5.1
     # via -r requirements.in
 ffmpeg-python==0.2.0
     # via gftools
-filelock==3.29.4
+filelock==4.3.0
     # via youseedee
 fontfeatures==1.9.0
     # via gftools
