@@ -42,7 +42,7 @@ charset-normalizer==3.4.7
     # via requests
 compreffor==0.6.0
     # via ufo2ft
-cryptography==49.0.0
+cryptography==50.0.0
     # via pyjwt
 defcon==0.12.2
     # via glyphsets
