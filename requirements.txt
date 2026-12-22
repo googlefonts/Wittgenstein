@@ -250,7 +250,7 @@ unicodedata2==17.0.1
     #   glyphsets
 unidecode==1.4.0
     # via gftools
-urllib3==2.7.0
+urllib3==2.8.0
     # via
     #   pygithub
     #   requests
